@@ -1,0 +1,24 @@
+{
+  "name": "PACORA",
+  "short_name": "PACORA",
+  "description": "PACORA: tu negocio bajo control.",
+  "start_url": "./?app=pacora-v2",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf4fc",
+  "theme_color": "#073b70",
+  "icons": [
+    {
+      "src": "pacora-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "pacora-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
